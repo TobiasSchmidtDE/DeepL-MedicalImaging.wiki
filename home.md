@@ -26,14 +26,14 @@
 
 ## Meeting Notes
 - [Meeting 07.04.20](Meeting-07.04.20)
-- [Meeting 17.04.20](Meeting 17.04.20)
-- [Meeting 30.04.20](Meeting 30.04.20)
-- [Meeting 14.05.20](Meeting 14.05.20)
-- [Meeting 28.05.20](Meeting 28.05.20)
-- [Meeting 15.06.20](Meeting 15.06.20)
-- [Meeting 22.07.20](Meeting 22.07.20)
-- [Meeting 20.08.20](Meeting 20.08.20)
-- [Meeting 28.08.20](Meeting 28.08.2020)
+- [Meeting 17.04.20](Meeting-17.04.20)
+- [Meeting 30.04.20](Meeting-30.04.20)
+- [Meeting 14.05.20](Meeting-14.05.20)
+- [Meeting 28.05.20](Meeting-28.05.20)
+- [Meeting 15.06.20](Meeting-15.06.20)
+- [Meeting 22.07.20](Meeting-22.07.20)
+- [Meeting 20.08.20](Meeting-20.08.20)
+- [Meeting 28.08.20](Meeting-28.08.2020)
 
 ## Experiment Logging
 Since model evaluations are generated automatically it is important that the "Experiment Logging" remains the at the end of this page
