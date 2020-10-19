@@ -5,27 +5,27 @@
 [Overview of the Repository](Overview)
 
 - Infrastructure
-  - [GPU Training](Training on GPUs)
+  - [GPU Training](Training-on-GPUs)
   - [Docker](Docker)
   - [Remote Access (Jupyter & Tensorboard)](Remote-Access-(Jupyter-and-Tensorboard))
 - Dataset
-  - [Data Sets](Data Set & Preprocessing Methods)
+  - [Data Sets](Data-Set-&-Preprocessing-Methods)
 - Preprocessing
   - [Preprocessing](Preprocessing)
-  - [Uncertainty Encoding](Uncertainty Encoding)
+  - [Uncertainty Encoding](Uncertainty-Encoding)
 - Advanced Architectures
   - [Ensemble](Ensemble) 
-  - [Chexpert Leader JF Healthcare](Chexpert Leader JF Healtchare)
+  - [Chexpert Leader JF Healthcare](Chexpert-Leader-JF-Healtchare)
   - [Visualizing Predictions](Visualizing-Predictions)
 - Demo Application
-  - [Demo Application](Demo Application)
+  - [Demo Application](Demo-Application)
 - Conclusion
-  - [Final Results](Final Results)
-  - [Challenges & Learnings](Learnings & Challenges)
-  - [Future Work](Future Work)
+  - [Final Results](Final-Results)
+  - [Challenges & Learnings](Learnings-&-Challenges)
+  - [Future Work](Future-Work)
 
 ## Meeting Notes
-- [Meeting 07.04.20](Meeting 07.04.20)
+- [Meeting 07.04.20](Meeting-07.04.20)
 - [Meeting 17.04.20](Meeting 17.04.20)
 - [Meeting 30.04.20](Meeting 30.04.20)
 - [Meeting 14.05.20](Meeting 14.05.20)
